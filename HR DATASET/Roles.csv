@@ -1,0 +1,16 @@
+RoleID,JobRole,JobLevel,ExpectedSalaryRange
+1,hr executive,Junior,300000-500000
+2,hr manager,Manager,800000-1300000
+3,Data Analyst,Mid,500000-900000
+4,Software Engineer,Mid,600000-1100000
+5,Senior Software Engineer,Senior,1200000-2200000
+6,Project Manager,Manager,1500000-2800000
+7,Marketing Specialist,Junior,400000-700000
+8, Marketing Manager ,Manager,1000000-1800000
+9,Sales Executive,Junior,350000-600000
+10,Sales Manager,Manager,900000-1700000
+11,Finance Analyst,Mid,550000-950000
+12,finance manager,Manager,1100000-2000000
+13,Operations Manager,Manager,1000000-1900000
+14,Customer Support Executive,Junior,300000-550000
+15,Administration Executive,Junior,280000-480000
